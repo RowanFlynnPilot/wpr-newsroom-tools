@@ -2,17 +2,83 @@
   "portchester": [
     {
       "date": "2026-11-30",
-      "time": "7:00 PM",
+      "time": "6:30 PM",
       "name": "Planning Commission Meeting",
       "url": "https://portchesterny.portal.civicclerk.com/event/351/overview",
-      "source": "portchester"
+      "source": "portchester",
+      "preview": {
+        "overview": "The Planning Commission is scheduled to hold two public hearings on proposals to add an outdoor dining area at a restaurant and expand a Costco building. The commission will also consider a special exception to renovate an accessory dwelling unit into a habitable space.",
+        "items": [
+          {
+            "item": "Public hearing: Outdoor dining area at 179 Rectory Street restaurant",
+            "why": "The Sonora Group seeks approval to create an outdoor dining area adjacent to an existing restaurant at 179 Rectory Street.",
+            "action": "hearing"
+          },
+          {
+            "item": "Public hearing: Costco building expansion at 1 Westchester Avenue",
+            "why": "Costco Wholesale Corporation seeks approval to expand the southeast corner of its building and add exterior stairs at 1 Westchester Avenue.",
+            "action": "hearing"
+          },
+          {
+            "item": "Special exception: Accessory dwelling unit at 35 Glen Avenue",
+            "why": "An application seeks site plan approval and a special exception (a permit allowing a use not normally allowed) to renovate a detached accessory dwelling unit into habitable space at 35 Glen Avenue.",
+            "action": "discussion"
+          }
+        ],
+        "publicComment": true,
+        "closedSession": false,
+        "hearings": [
+          "Outdoor dining area at 179 Rectory Street restaurant",
+          "Costco building expansion at 1 Westchester Avenue"
+        ],
+        "generated": "2026-11-29T23:28:07+00:00"
+      }
     },
     {
       "date": "2026-12-02",
       "time": "6:30 PM",
       "name": "Board of Trustees Agenda Workshop",
       "url": "https://portchesterny.portal.civicclerk.com/event/376/overview",
-      "source": "portchester"
+      "source": "portchester",
+      "preview": {
+        "overview": "The Board of Trustees is scheduled to discuss multiple proposals affecting residents, including e-bikes and e-scooters, new parking, and a traffic study at Willett Avenue and Highland Street.",
+        "items": [
+          {
+            "item": "E-bikes and e-scooters: rules now that county enables local regulation",
+            "why": "Westchester County has allowed villages to set their own rules for e-bikes and e-scooters. The board will discuss what Port Chester's rules should be.",
+            "action": "discussion"
+          },
+          {
+            "item": "Solar-powered beacon and crosswalk at Willett Avenue and Highland Street",
+            "why": "The board will discuss adding a solar-powered beacon and crosswalk at this intersection and will review funding for a traffic study and integration plan.",
+            "action": "discussion"
+          },
+          {
+            "item": "Handicapped parking spaces on Putnam Avenue",
+            "why": "The board will discuss adding handicapped parking spaces on Putnam Avenue.",
+            "action": "discussion"
+          },
+          {
+            "item": "Port Chester Rescue and Recovery Bureau EMS operating budget for 2027",
+            "why": "The board will review the 2027 budget for the village's EMS service.",
+            "action": "report"
+          },
+          {
+            "item": "One-way traffic on Oak Street during school hours",
+            "why": "The board will discuss making Oak Street one-way at Olivia from 7 to 9 a.m. and 2 to 4 p.m. on school days.",
+            "action": "discussion"
+          },
+          {
+            "item": "Apptegy trademark agreement",
+            "why": "The board is being asked to approve a trademark agreement and authorize Village Manager Stuart L. Rabin to sign it.",
+            "action": "vote"
+          }
+        ],
+        "publicComment": false,
+        "closedSession": true,
+        "hearings": [],
+        "generated": "2026-11-29T23:28:07+00:00"
+      }
     },
     {
       "date": "2026-12-07",
@@ -68,6 +134,20 @@
       "time": "7:00 PM",
       "name": "Board of Trustees Regular Meeting-1st",
       "url": "https://portchesterny.portal.civicclerk.com/event/390/overview",
+      "source": "portchester"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "12:00 AM",
+      "name": "Industrial Development Agency (IDA)",
+      "url": "https://portchesterny.portal.civicclerk.com/event/459/overview",
+      "source": "portchester"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "6:45 PM",
+      "name": "Industrial Development Agency (IDA) Regular Meeting",
+      "url": "https://portchesterny.portal.civicclerk.com/event/417/overview",
       "source": "portchester"
     }
   ]

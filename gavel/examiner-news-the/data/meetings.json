@@ -5,33 +5,33 @@
     "title": "Industrial Development Agency (IDA) Regular Meeting",
     "date": "November 17, 2026",
     "shortDate": "NOV 17",
-    "committee": "Industrial Development Agency (IDA)",
+    "committee": "Port Chester Industrial Development Agency",
     "duration": null,
     "url": "https://portchesterny.portal.civicclerk.com/event/415/files",
     "docUrl": "https://portchesterny.portal.civicclerk.com/event/415/files",
-    "isAgendaOnly": true,
+    "isAgendaOnly": false,
     "badge": null,
-    "overview": "Based on the published agenda, the Port Chester Industrial Development Agency was scheduled to hold a regular meeting to review minutes, consider a mixed-use development presentation from Lincoln Property Company and Hudson Realty Capital for properties on Westchester and Irving Avenues, and receive reports from various agency departments. The meeting was also set to address a job shortfall at Port & Main and discuss an IDA audit regarding posting of sensitive information.",
+    "overview": "The Port Chester Industrial Development Agency opened its November 17 meeting with six members present and approved monthly invoices. The board entered executive session to discuss real property acquisition or sale matters. A presentation on a mixed-use project at Westchester and Irving Avenues was heard. Reports covered development activity, planning initiatives, and an audit concern about sensitive information posting.",
     "agenda": [
       {
-        "time": "6:30pm",
-        "item": "Roll Call"
+        "time": "6:30 PM",
+        "item": "Roll call"
       },
       {
         "time": "N/A",
-        "item": "Approval of Minutes from October 14, 2026"
+        "item": "Approval of October 14, 2026 minutes"
       },
       {
         "time": "N/A",
-        "item": "Presentation - Lincoln Property Company with Hudson Realty Capital on a mixed use project at 223-227 Westchester Ave and 204-220 Irving Ave"
+        "item": "Lincoln Property Company and Hudson Realty Capital presentation on mixed-use project at 223-227 Westchester Ave and 204-220 Irving Ave"
       },
       {
         "time": "N/A",
-        "item": "AD Report including job shortfall at Port & Main"
+        "item": "Agency Development Report including job shortfall at Port & Main"
       },
       {
         "time": "N/A",
-        "item": "Chairman's Remarks - Notes from Jersey City and update on G&S Investors Port Chester properties"
+        "item": "Chairman's remarks on Jersey City notes and G&S Investors Port Chester properties"
       },
       {
         "time": "N/A",
@@ -39,58 +39,47 @@
       },
       {
         "time": "N/A",
-        "item": "IT Director Report including Wayne County NYS Comptroller IDA Audit regarding posting of sensitive info"
+        "item": "IT Director Report including Wayne County NYS Comptroller IDA Audit regarding posting of sensitive information"
       },
       {
         "time": "N/A",
-        "item": "Treasurer's Report - Approval of Invoices and Agency Financial Snapshot"
+        "item": "Approval of invoices and Agency Financial Snapshot"
       },
       {
         "time": "N/A",
-        "item": "Executive Session to discuss proposed acquisition, sale or lease of real property or securities"
+        "item": "Executive session to discuss proposed acquisition, sale or lease of real property or acquisition of securities"
       }
     ],
     "discussions": [
       {
-        "item": "Lincoln Property Company Mixed-Use Development Presentation",
-        "body": "The IDA was scheduled to receive a presentation from Lincoln Property Company and Hudson Realty Capital regarding a mixed-use project assembled at 223-227 Westchester Avenue and 204-220 Irving Avenue. The presentation was expected to outline details of this development initiative."
+        "item": "Approval of October 14, 2026 Minutes",
+        "body": "The board voted to approve the minutes from the October 14, 2026 meeting. The vote passed without objection."
       },
       {
-        "item": "Port & Main Job Shortfall",
-        "body": "The AD Report was set to address a job shortfall at Port & Main. The report was expected to provide information regarding employment targets or requirements at this location."
+        "item": "Lincoln Property Company and Hudson Realty Capital Presentation",
+        "body": "Lincoln Property Company and Hudson Realty Capital presented a mixed-use project proposal for properties at 223-227 Westchester Ave and 204-220 Irving Ave. No vote record indicates action taken on this presentation."
       },
       {
-        "item": "G&S Investors Port Chester Properties",
-        "body": "The Chairman was scheduled to provide remarks including notes from Jersey City and an update on G&S Investors Port Chester properties. This item was expected to offer insight into ongoing or prospective development activities."
+        "item": "Approval of Monthly Invoices",
+        "body": "The board voted to approve monthly invoices. The motion passed without objection."
       },
       {
-        "item": "MTA Underpass, Liberty Square and Summerfield Park Projects",
-        "body": "The Planning Director was scheduled to provide an update on the MTA underpass, Liberty Square, and Summerfield Park RFP, including timeline information. This report was expected to detail progress and next steps for these community infrastructure initiatives."
-      },
-      {
-        "item": "Wayne County NYS Comptroller IDA Audit",
-        "body": "The IT Director was scheduled to report on a Wayne County NYS Comptroller IDA Audit regarding the posting of sensitive information. This item was set to address audit findings and any related compliance matters."
-      },
-      {
-        "item": "Approval of Invoices and Financial Snapshot",
-        "body": "The Treasurer was scheduled to present invoices for approval and provide an agency financial snapshot. This report was expected to give the board current information on the agency's financial status and pending expenditures."
+        "item": "Executive Session on Real Property and Securities",
+        "body": "The board voted 7-0 to enter executive session to discuss acquisition, sale or lease of real property or securities. Daniel Brakewood moved and Sylvia Dundon seconded the motion. The board later voted 7-0 to end executive session."
       }
     ],
     "publicComment": "Not indicated on agenda.",
     "actionItems": [
-      "scheduled to approve minutes from October 14, 2026",
-      "expected to consider presentation from Lincoln Property Company and Hudson Realty Capital on mixed-use development",
-      "scheduled to review and approve invoices",
-      "set to hear reports from AD, Planning Director, and IT Director",
-      "expected to hold executive session regarding real property or securities matters"
+      "Board approved monthly invoices for the agency.",
+      "Board entered and exited executive session regarding real property and securities matters.",
+      "Next regularly scheduled meeting is December 9, 2026."
     ],
     "topics": [
       "Development",
-      "Mixed-Use Projects",
-      "Port & Main",
-      "Financial Report",
-      "Infrastructure Projects",
-      "Audit Compliance"
+      "Real Property",
+      "Mixed-Use Project",
+      "Audit",
+      "Financial Reports"
     ],
     "votes": [],
     "civicItems": [
@@ -98,7 +87,24 @@
         "number": "1.",
         "name": "IDA Roll Call",
         "desc": "IDA Roll Call",
-        "votes": [],
+        "votes": [
+          {
+            "motion": "Motion to Open Meeting",
+            "passed": true,
+            "initiator": "George Ford",
+            "seconder": "Daniel Brakewood",
+            "yes": [
+              "John Hiensch",
+              "Richard OConnell",
+              "James Taylor",
+              "George Ford",
+              "Daniel Brakewood",
+              "Francis (Frank) Ferrara"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
         "docs": [],
         "children": []
       },
@@ -113,7 +119,25 @@
             "number": "a.",
             "name": "October 14, 2026",
             "desc": "",
-            "votes": [],
+            "votes": [
+              {
+                "motion": "Motion to Approve Minutes",
+                "passed": true,
+                "initiator": "James Taylor",
+                "seconder": "Daniel Brakewood",
+                "yes": [
+                  "Richard OConnell",
+                  "James Taylor",
+                  "George Ford",
+                  "Daniel Brakewood",
+                  "Francis (Frank) Ferrara"
+                ],
+                "no": [],
+                "abstain": [
+                  "John Hiensch"
+                ]
+              }
+            ],
             "docs": [
               {
                 "name": "PCIDA Minutes 26 10 14",
@@ -135,7 +159,7 @@
         "children": [
           {
             "number": "a.",
-            "name": "<a href=\"https://lpc.com/\" target=\"_blank\" rel=\"noopener noreferrer\"><u>Lincoln Property Company</u></a> and <a href=\"https://hudsoncap.com/\" target=\"_blank\" rel=\"noopener noreferrer\"><u>Hudson Realty Company</u></a> Presentation",
+            "name": "Lincoln Property Company and Hudson Realty Company Presentation",
             "desc": "",
             "votes": [],
             "docs": [
@@ -280,7 +304,25 @@
             "number": "a.",
             "name": "Approval of Invoices",
             "desc": "",
-            "votes": [],
+            "votes": [
+              {
+                "motion": "Motion to Approve Monthly Invoices",
+                "passed": true,
+                "initiator": "John Hiensch",
+                "seconder": "Sylvia Dundon",
+                "yes": [
+                  "John Hiensch",
+                  "Richard OConnell",
+                  "James Taylor",
+                  "Sylvia Dundon",
+                  "George Ford",
+                  "Daniel Brakewood",
+                  "Francis (Frank) Ferrara"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
             "docs": [
               {
                 "name": "TREASURER'S REPORT - APPROVAL OF INVOICES 11-17-2026 IDA MTG",
@@ -312,7 +354,42 @@
         "number": "9.",
         "name": "Executive Session - To discuss the proposed acquisition, sale or lease of real property or the proposed acquisition of securities, or sale or exchange of securities held by such public body, but only when publicity would substantially affect the value thereof.",
         "desc": "Executive Session — To discuss the proposed acquisition, sale or lease of real property or the proposed acquisition of securities, or sale or exchange of securities held by such public body, but only when publicity would substantially affect the value thereof.",
-        "votes": [],
+        "votes": [
+          {
+            "motion": "Motion to Enter into Executive Session",
+            "passed": true,
+            "initiator": "Daniel Brakewood",
+            "seconder": "Sylvia Dundon",
+            "yes": [
+              "John Hiensch",
+              "Richard OConnell",
+              "James Taylor",
+              "Sylvia Dundon",
+              "George Ford",
+              "Daniel Brakewood",
+              "Francis (Frank) Ferrara"
+            ],
+            "no": [],
+            "abstain": []
+          },
+          {
+            "motion": "Motion to End Executive Session - Without Objection",
+            "passed": false,
+            "initiator": " ",
+            "seconder": " ",
+            "yes": [
+              "John Hiensch",
+              "Richard OConnell",
+              "James Taylor",
+              "Sylvia Dundon",
+              "George Ford",
+              "Daniel Brakewood",
+              "Francis (Frank) Ferrara"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
         "docs": [],
         "children": []
       },
@@ -320,7 +397,25 @@
         "number": "10.",
         "name": "Adjournment",
         "desc": "",
-        "votes": [],
+        "votes": [
+          {
+            "motion": "Motion to Adjourn - Without Objection",
+            "passed": false,
+            "initiator": " ",
+            "seconder": " ",
+            "yes": [
+              "John Hiensch",
+              "Richard OConnell",
+              "James Taylor",
+              "Sylvia Dundon",
+              "George Ford",
+              "Daniel Brakewood",
+              "Francis (Frank) Ferrara"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
         "docs": [],
         "children": [
           {
@@ -341,13 +436,13 @@
     "title": "Local Development Corporation (LDC)",
     "date": "November 17, 2026",
     "shortDate": "NOV 17",
-    "committee": "Local Development Corporation (PCLDC)",
+    "committee": "Local Development Corporation",
     "duration": null,
     "url": "https://portchesterny.portal.civicclerk.com/event/470/files",
     "docUrl": "https://portchesterny.portal.civicclerk.com/event/470/files",
-    "isAgendaOnly": true,
+    "isAgendaOnly": false,
     "badge": null,
-    "overview": "Based on the published agenda, the Port Chester Local Development Corporation was scheduled to hold a regular meeting on November 17, 2026, to address routine administrative matters including approval of previous meeting minutes and consideration of staff contract renewals.",
+    "overview": "The Port Chester Local Development Corporation approved staff contract renewals for 2026-2027 and affirmed October minutes at its November 17 meeting. The seven-member board voted unanimously to open the meeting and adjourn. No substantive development or financing matters were on the agenda.",
     "agenda": [
       {
         "time": "7:30 PM",
@@ -368,23 +463,22 @@
     ],
     "discussions": [
       {
-        "item": "Approval of Minutes",
-        "body": "The LDC was scheduled to review and approve the minutes from its October 14, 2026 meeting. This is a routine procedural item for board record-keeping."
+        "item": "Approval of Minutes from October 14, 2026",
+        "body": "The board approved the October 14, 2026 minutes. The vote count was not recorded in the official records."
       },
       {
         "item": "Staff Contract Renewals",
-        "body": "The LDC was set to consider renewal of staff contracts. The specific details of which positions or contract terms were subject to renewal were not detailed in the published agenda."
+        "body": "The board voted to approve staff contracts for 2026-2027. The vote count was not recorded in the official records."
       }
     ],
     "publicComment": "Not indicated on agenda.",
     "actionItems": [
-      "Expected to approve minutes from October 14, 2026",
-      "Scheduled to consider staff contract renewals"
+      "Staff contracts renewed for fiscal year 2026-2027",
+      "Next regularly scheduled LDC meeting set for December 9, 2026"
     ],
     "topics": [
-      "Administrative Operations",
       "Staffing",
-      "Port Chester LDC"
+      "Local Development Corporation Operations"
     ],
     "votes": [],
     "civicItems": [
@@ -392,7 +486,25 @@
         "number": "1.",
         "name": "LDC Roll Call",
         "desc": "LDC Roll Call",
-        "votes": [],
+        "votes": [
+          {
+            "motion": "Motion to Open Meeting - Without Objection",
+            "passed": true,
+            "initiator": " ",
+            "seconder": " ",
+            "yes": [
+              "Sylvia Dundon",
+              "George Ford",
+              "John Hiensch",
+              "Richard OConnell",
+              "James Taylor",
+              "Francis (Frank) Ferrara",
+              "Daniel Brakewood"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
         "docs": [],
         "children": []
       },
@@ -407,7 +519,25 @@
             "number": "a.",
             "name": "Minutes of October 14, 2026",
             "desc": "",
-            "votes": [],
+            "votes": [
+              {
+                "motion": "Motion to Approve Minutes",
+                "passed": true,
+                "initiator": "Daniel Brakewood",
+                "seconder": "George Ford",
+                "yes": [
+                  "Sylvia Dundon",
+                  "George Ford",
+                  "James Taylor",
+                  "Francis (Frank) Ferrara",
+                  "Daniel Brakewood"
+                ],
+                "no": [],
+                "abstain": [
+                  "John Hiensch"
+                ]
+              }
+            ],
             "docs": [
               {
                 "name": "PCLDC October Minutes DRAFT (003)",
@@ -431,7 +561,25 @@
             "number": "a.",
             "name": "Staff Contact Renewals",
             "desc": "",
-            "votes": [],
+            "votes": [
+              {
+                "motion": "Motion to Approve Staff Contract for 2026-2027",
+                "passed": true,
+                "initiator": "John Hiensch",
+                "seconder": "Sylvia Dundon",
+                "yes": [
+                  "Sylvia Dundon",
+                  "George Ford",
+                  "John Hiensch",
+                  "Richard OConnell",
+                  "James Taylor",
+                  "Francis (Frank) Ferrara",
+                  "Daniel Brakewood"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
             "docs": [
               {
                 "name": "PCLDC Consultant Agreements -November 17 2026 FINAL (002)_Redacted",
@@ -448,7 +596,25 @@
         "number": "4.",
         "name": "Adjournment",
         "desc": "",
-        "votes": [],
+        "votes": [
+          {
+            "motion": "Motion to Adjourn",
+            "passed": true,
+            "initiator": "James Taylor",
+            "seconder": "John Hiensch",
+            "yes": [
+              "Sylvia Dundon",
+              "George Ford",
+              "John Hiensch",
+              "Richard OConnell",
+              "James Taylor",
+              "Francis (Frank) Ferrara",
+              "Daniel Brakewood"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
         "docs": [],
         "children": [
           {
@@ -664,7 +830,7 @@
         "children": [
           {
             "number": "1.",
-            "name": "Public hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 155-157 Irving Avenue project additional time to secure a building permit under its Site Plan Approval.<br data-pasted=\"true\"><br>RESOLUTION 0.5: Finding that the action relating to 157 Irving Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“SEQRA”) and is exempt from SEQRA review, and adopting Local Law No. I-XX of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Irving Avenue Project under the Site Plan Approval of November 27, 2023",
+            "name": "Public hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 155-157 Irving Avenue project additional time to secure a building permit under its Site Plan Approval. RESOLUTION 0.5: Finding that the action relating to 157 Irving Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“SEQRA”) and is exempt from SEQRA review, and adopting Local Law No. I-XX of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Irving Avenue Project under the Site Plan Approval of November 27, 2023",
             "desc": "",
             "votes": [],
             "docs": [
@@ -739,7 +905,7 @@
           },
           {
             "number": "2.",
-            "name": "Public hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 157 Westchester Avenue project additional time to secure a building permit under its Site Plan Approval.<br data-pasted=\"true\"><br>RESOLUTION 0.75: Finding that the action relating to 157 Westchester Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“Seqra”) and is exempt from SEQRA Review, and adopting Local Law No. I-XXI of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Westchester Avenue Project under the Site Plan Approval of November 27, 2023",
+            "name": "Public hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 157 Westchester Avenue project additional time to secure a building permit under its Site Plan Approval. RESOLUTION 0.75: Finding that the action relating to 157 Westchester Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“Seqra”) and is exempt from SEQRA Review, and adopting Local Law No. I-XXI of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Westchester Avenue Project under the Site Plan Approval of November 27, 2023",
             "desc": "",
             "votes": [],
             "docs": [
@@ -1082,7 +1248,7 @@
           },
           {
             "number": "5.",
-            "name": "ADD-ON - From Rev. Franco Pinto requesting to host a procession on Friday, December 11, 2026 at 5PM ",
+            "name": "ADD-ON - From Rev. Franco Pinto requesting to host a procession on Friday, December 11, 2026 at 5PM",
             "desc": "",
             "votes": [],
             "docs": [
@@ -1354,7 +1520,7 @@
         "children": [
           {
             "number": "1.",
-            "name": "Department of Code Enforcement Presentation by Acting Director of Code Enforcement, Michael J. Panella, ",
+            "name": "Department of Code Enforcement Presentation by Acting Director of Code Enforcement, Michael J. Panella,",
             "desc": "",
             "votes": [],
             "docs": [
@@ -1378,7 +1544,7 @@
         "children": [
           {
             "number": "1.",
-            "name": "Public hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 155-157 Irving Avenue project additional time to secure a building permit under its Site Plan Approval.<br data-pasted=\"true\"><br>RESOLUTION 0.5: Finding that the action relating to 157 Irving Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“SEQRA”) and is exempt from SEQRA review, and adopting Local Law No. I-XX of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Irving Avenue Project under the Site Plan Approval of November 27, 2023<br><br><br>",
+            "name": "Public hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 155-157 Irving Avenue project additional time to secure a building permit under its Site Plan Approval. RESOLUTION 0.5: Finding that the action relating to 157 Irving Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“SEQRA”) and is exempt from SEQRA review, and adopting Local Law No. I-XX of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Irving Avenue Project under the Site Plan Approval of November 27, 2023",
             "desc": "",
             "votes": [],
             "docs": [
@@ -1441,7 +1607,7 @@
           },
           {
             "number": "2.",
-            "name": "Public hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 157 Westchester Avenue project additional time to secure a building permit under its Site Plan Approval.<br data-pasted=\"true\"><br>RESOLUTION 0.75: Finding that the action relating to 157 Westchester Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“Seqra”) and is exempt from SEQRA Review, and adopting Local Law No. I-XXI of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Westchester Avenue Project under the Site Plan Approval of November 27, 2023<br><br><br>",
+            "name": "Public hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 157 Westchester Avenue project additional time to secure a building permit under its Site Plan Approval. RESOLUTION 0.75: Finding that the action relating to 157 Westchester Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“Seqra”) and is exempt from SEQRA Review, and adopting Local Law No. I-XXI of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Westchester Avenue Project under the Site Plan Approval of November 27, 2023",
             "desc": "",
             "votes": [],
             "docs": [
@@ -1507,7 +1673,7 @@
         "children": [
           {
             "number": "1.",
-            "name": "Setting a defined time frame for request for street closures, police escorts and use of Village property<br><br>From 10/05 Meeting Requested by: BOT",
+            "name": "Setting a defined time frame for request for street closures, police escorts and use of Village property From 10/05 Meeting Requested by: BOT",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -1804,7 +1970,7 @@
         "children": [
           {
             "number": "1.",
-            "name": "Discussion on e-bike and scooter safety in the Village<br>Requested by: Mayor Marino & Trustee Dundon",
+            "name": "Discussion on e-bike and scooter safety in the Village Requested by: Mayor Marino & Trustee Dundon",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -1812,7 +1978,7 @@
           },
           {
             "number": "2.",
-            "name": "Update on IMA with the Town of Rye with regards to outstanding parking ticket collection<br>From 10/05 Meeting Requested by: BOT",
+            "name": "Update on IMA with the Town of Rye with regards to outstanding parking ticket collection From 10/05 Meeting Requested by: BOT",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -1820,7 +1986,7 @@
           },
           {
             "number": "3.",
-            "name": "Setting term limits for the Mayor and Board of Trustees<br>Requested by: Trustee Dorazio",
+            "name": "Setting term limits for the Mayor and Board of Trustees Requested by: Trustee Dorazio",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -1828,7 +1994,7 @@
           },
           {
             "number": "4.",
-            "name": "Revise Board Agenda Processes and Board Policies & Procedures<br>Requested by: BOT",
+            "name": "Revise Board Agenda Processes and Board Policies & Procedures Requested by: BOT",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -1836,7 +2002,7 @@
           },
           {
             "number": "5.",
-            "name": "Discussion on murals<br>Requested by: Trustee Ford",
+            "name": "Discussion on murals Requested by: Trustee Ford",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -1844,7 +2010,7 @@
           },
           {
             "number": "6.",
-            "name": "Discussion on criteria for providing site plan extension approvals<br>Requested by: Trustee Ford",
+            "name": "Discussion on criteria for providing site plan extension approvals Requested by: Trustee Ford",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -1852,7 +2018,7 @@
           },
           {
             "number": "7.",
-            "name": "Discussion on Day Care centers<br>Requested by: Trustee Ford",
+            "name": "Discussion on Day Care centers Requested by: Trustee Ford",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -1860,7 +2026,7 @@
           },
           {
             "number": "8.",
-            "name": "RFP. 2026-07 - Professional Consulting Services for Residential Parking, Traffic Circulation, and Public Safety Study<br>Requested by: Village Manager Stuart L. Rabin",
+            "name": "RFP. 2026-07 - Professional Consulting Services for Residential Parking, Traffic Circulation, and Public Safety Study Requested by: Village Manager Stuart L. Rabin",
             "desc": "",
             "votes": [],
             "docs": [
@@ -1875,7 +2041,7 @@
           },
           {
             "number": "9.",
-            "name": "Discussion on choosing who can chair a committee<br>Requested by: Trustee Abel",
+            "name": "Discussion on choosing who can chair a committee Requested by: Trustee Abel",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -2079,7 +2245,7 @@
         "children": [
           {
             "number": "a.",
-            "name": "<strong>September 28, 2026</strong>",
+            "name": "September 28, 2026",
             "desc": "",
             "votes": [],
             "docs": [
@@ -2103,7 +2269,7 @@
         "children": [
           {
             "number": "a.",
-            "name": "<strong>Case #2024-0255 - 35 Traverse Avenue</strong><br>An application submitted for modification of an existing building with a new two story rear extension, submitted by Ana Soto Fedigan on behalf of Spanish United Pentecostal Church for property located at 35 Traverse Avenue, Section: 142.39, Block: 1, Lot(s): 38",
+            "name": "Case #2024-0255 - 35 Traverse Avenue An application submitted for modification of an existing building with a new two story rear extension, submitted by Ana Soto Fedigan on behalf of Spanish United Pentecostal Church for property located at 35 Traverse Avenue, Section: 142.39, Block: 1, Lot(s): 38",
             "desc": "",
             "votes": [],
             "docs": [
@@ -2202,7 +2368,7 @@
           },
           {
             "number": "b.",
-            "name": "<strong>Case # 2026-0275 - 21 Grace Church Street</strong><br>An application submitted for for Site Plan approval for a change of use and Special Exception Use Approval for one tenant space changing from coffee manufacturing with a subtenant (processing marble&amp; stone business) submitted by Aldo Vitagliano Esq. on behalf of Coffee Holding Company Inc., &nbsp;for property located at 21 Grace Church &nbsp;Street, Section: 142.38, Block: 2, Lot(s): 33",
+            "name": "Case # 2026-0275 - 21 Grace Church Street An application submitted for for Site Plan approval for a change of use and Special Exception Use Approval for one tenant space changing from coffee manufacturing with a subtenant (processing marble& stone business) submitted by Aldo Vitagliano Esq. on behalf of Coffee Holding Company Inc., for property located at 21 Grace Church Street, Section: 142.38, Block: 2, Lot(s): 33",
             "desc": "",
             "votes": [],
             "docs": [
@@ -2511,7 +2677,7 @@
           },
           {
             "number": "c.",
-            "name": "<strong>Case #2026-0274 - 179 Rectory Street</strong><br>An application submitted for the creation of an outdoor dining area adjacent to an existing restaurant, submitted by The Sonora Group, Rafael Palomino, for property located at 179 Rectory Street, Section:136.71, Block:1, Lot(s): 50",
+            "name": "Case #2026-0274 - 179 Rectory Street An application submitted for the creation of an outdoor dining area adjacent to an existing restaurant, submitted by The Sonora Group, Rafael Palomino, for property located at 179 Rectory Street, Section:136.71, Block:1, Lot(s): 50",
             "desc": "",
             "votes": [],
             "docs": [
@@ -2532,7 +2698,7 @@
           },
           {
             "number": "d.",
-            "name": "<strong>Case #2026-0276 - 1 Westchester Avenue - Request to Adjourn</strong><br>An application submitted for the expansion of the southeast corner of the building and an addition of exterior stairs, submitted by Nick Tose Director of Real Estate for Costco Wholesale Corporation for property located at 1 Westchester Avenue, Section: 142.31, Block: 1, Lot(s): 1",
+            "name": "Case #2026-0276 - 1 Westchester Avenue - Request to Adjourn An application submitted for the expansion of the southeast corner of the building and an addition of exterior stairs, submitted by Nick Tose Director of Real Estate for Costco Wholesale Corporation for property located at 1 Westchester Avenue, Section: 142.31, Block: 1, Lot(s): 1",
             "desc": "",
             "votes": [],
             "docs": [
@@ -2760,7 +2926,7 @@
         "children": [
           {
             "number": "1.",
-            "name": "<table border=\"1\" cellspacing=\"0\" cellpadding=\"0\" width=\"696\" style=\"border-collapse: collapse;border-width: medium;border-style: none;border-color: currentcolor;border-image: none;width: 526px;\"><tbody><tr><td style=\"width: 100%; border: 1pt solid windowtext; background: rgb(217, 217, 217); padding: 0in 5.4pt; height: 16.6pt; vertical-align: top;\"><p style='margin:0in;font-size:16px;font-family:\"Times New Roman\",serif;text-align:center;'><strong><span style='font-size:19px;font-family:\"Arial\",sans-serif;color:black;'>REQUEST ADD-ON DISCUSSION(S)</span></strong></p></td></tr></tbody></table><br><br>Discussion on e-bike and scooter safety in the Village<br>Requested by: Mayor Marino & Trustee Dundon",
+            "name": "REQUEST ADD-ON DISCUSSION(S) Discussion on e-bike and scooter safety in the Village Requested by: Mayor Marino & Trustee Dundon",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -2777,7 +2943,7 @@
         "children": [
           {
             "number": "1.",
-            "name": "Public Hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 155-157 Irving Avenue project additional time to secure a building permit under its Site Plan Approval.<br data-pasted=\"true\"><br><strong>RESOLUTION 0.5: </strong>Finding that the action relating to 157 Irving Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“SEQRA”) and is exempt from SEQRA review, and adopting Local Law No. I-XX of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Irving Avenue Project under the Site Plan Approval of November 27, 2023.",
+            "name": "Public Hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 155-157 Irving Avenue project additional time to secure a building permit under its Site Plan Approval. RESOLUTION 0.5: Finding that the action relating to 157 Irving Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“SEQRA”) and is exempt from SEQRA review, and adopting Local Law No. I-XX of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Irving Avenue Project under the Site Plan Approval of November 27, 2023.",
             "desc": "",
             "votes": [],
             "docs": [
@@ -2840,7 +3006,7 @@
           },
           {
             "number": "2.",
-            "name": "Public hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 157 Westchester Avenue project additional time to secure a building permit under its Site Plan Approval.<br data-pasted=\"true\"><br><strong>RESOLUTION 0.75:</strong> Finding that the action relating to 157 Westchester Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“Seqra”) and is exempt from SEQRA Review, and adopting Local Law No. I-XXI of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Westchester Avenue Project under the Site Plan Approval of November 27, 2023.",
+            "name": "Public hearing to consider the advisability of adopting a local law amending the Code of the Village of Port Chester, Chapter 345, “Zoning,” adding a new subsection to 345-805G(7) providing the 157 Westchester Avenue project additional time to secure a building permit under its Site Plan Approval. RESOLUTION 0.75: Finding that the action relating to 157 Westchester Avenue is a “Qualified Action” under the New York State Environmental Quality Review Act (“Seqra”) and is exempt from SEQRA Review, and adopting Local Law No. I-XXI of 2026, amending the code of the Village of Port Chester, Chapter 345, “Zoning” to provide additional time to the 157 Westchester Avenue Project under the Site Plan Approval of November 27, 2023.",
             "desc": "",
             "votes": [],
             "docs": [
@@ -2906,7 +3072,7 @@
         "children": [
           {
             "number": "1.",
-            "name": "ALREADY DISCUSSED PLEASE SEE ABOVE ADD-ON DISCUSSION ",
+            "name": "ALREADY DISCUSSED PLEASE SEE ABOVE ADD-ON DISCUSSION",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -2914,7 +3080,7 @@
           },
           {
             "number": "2.",
-            "name": "Update on IMA with the Town of Rye with regards to outstanding parking ticket collection<br>From 10/05 Meeting <br>Requested by: BOT",
+            "name": "Update on IMA with the Town of Rye with regards to outstanding parking ticket collection From 10/05 Meeting Requested by: BOT",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -2922,7 +3088,7 @@
           },
           {
             "number": "3.",
-            "name": "<table border=\"1\" cellspacing=\"0\" cellpadding=\"0\" width=\"696\" style=\"border-collapse: collapse;border-width: medium;border-style: none;border-color: currentcolor;border-image: none;width: 526px;\"><tbody><tr><td style=\"width: 100%; border: 1pt solid windowtext; background: rgb(217, 217, 217); padding: 0in 5.4pt; height: 16.6pt;\"><p style='margin:0in;font-size:16px;font-family:\"Times New Roman\",serif;text-align:center;'><strong><span style='font-size:19px;font-family:\"Arial\",sans-serif;color:black;'>REQUEST ADD-ON DISCUSSIONS</span></strong></p></td></tr></tbody></table><br>Setting term limits for the Mayor and Board of Trustees<br>Requested by: Trustee Dorazio",
+            "name": "REQUEST ADD-ON DISCUSSIONS Setting term limits for the Mayor and Board of Trustees Requested by: Trustee Dorazio",
             "desc": "",
             "votes": [],
             "docs": [
@@ -2937,7 +3103,7 @@
           },
           {
             "number": "4.",
-            "name": "Overnight Parking and Street Cleaning Fees Adjustments<br>Requested by: Trustee Dorazio",
+            "name": "Overnight Parking and Street Cleaning Fees Adjustments Requested by: Trustee Dorazio",
             "desc": "",
             "votes": [],
             "docs": [
@@ -2952,7 +3118,7 @@
           },
           {
             "number": "5.",
-            "name": "On approval of a street sign for Linden Pl acknowledging an autistic child in the neighborhood<br>Requested by: Trustee Dorazio",
+            "name": "On approval of a street sign for Linden Pl acknowledging an autistic child in the neighborhood Requested by: Trustee Dorazio",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -3000,7 +3166,7 @@
           },
           {
             "number": "2.",
-            "name": "<table border=\"1\" cellspacing=\"0\" cellpadding=\"0\" width=\"696\" style=\"border-collapse: collapse;border-width: medium;border-style: none;border-color: currentcolor;border-image: none;width: 526px;\"><tbody><tr><td style=\"width: 100%; border: 1pt solid windowtext; padding: 0in 5.4pt; vertical-align: top;\"><p style='margin:0in;font-size:16px;font-family:\"Times New Roman\",serif;text-align:center;'><strong><span style='font-size:19px;font-family:\"Arial\",sans-serif;'>REQUESTS ADD-ON <em><span style='font-family:\"Arial\",sans-serif;font-style:normal;'>RESOLUTIONS</span></em></span></strong></p></td></tr></tbody></table><br>Authorizing intergovernmental agreement with New York State for Endpoint Protection and Response Services",
+            "name": "REQUESTS ADD-ON RESOLUTIONS Authorizing intergovernmental agreement with New York State for Endpoint Protection and Response Services",
             "desc": "",
             "votes": [],
             "docs": [
@@ -3120,7 +3286,7 @@
         "children": [
           {
             "number": "1.",
-            "name": "Correspondence from Jon Haseltine, on behalf of Meals on Main Street  request that the Village designate the 3–4 curbside spaces directly adjacent to our lot at 509–511 N. Main St.",
+            "name": "Correspondence from Jon Haseltine, on behalf of Meals on Main Street request that the Village designate the 3–4 curbside spaces directly adjacent to our lot at 509–511 N. Main St.",
             "desc": "",
             "votes": [],
             "docs": [
@@ -3242,7 +3408,7 @@
         "children": [
           {
             "number": "a.",
-            "name": "<strong>Case #2026-0261 - 35 Traverse Avenue</strong><br data-pasted=\"true\"><br>Spanish United Pentecostal Church &nbsp; &nbsp;<br>35 Traverse Avenue &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>Port Chester, NY 10573 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>Harrison, New York 10528<br><br>Ana Soto Fedigan<br>Omni Architecture<br>43 Union Avenue&nbsp;<br>&nbsp; &nbsp; &nbsp; &nbsp;<br>On the premises 35 Traverse Avenue, located in the CD-5 Zoning District, being Section: 142.39, Block: 1, Lot(s): 38 on the assessment map of the Town of Rye, New York, an application submitted by Ana Soto Fedigan of Omni Architecture requesting a variance for 19 parking spaces",
+            "name": "Case #2026-0261 - 35 Traverse Avenue Spanish United Pentecostal Church 35 Traverse Avenue Port Chester, NY 10573 Harrison, New York 10528 Ana Soto Fedigan Omni Architecture 43 Union Avenue On the premises 35 Traverse Avenue, located in the CD-5 Zoning District, being Section: 142.39, Block: 1, Lot(s): 38 on the assessment map of the Town of Rye, New York, an application submitted by Ana Soto Fedigan of Omni Architecture requesting a variance for 19 parking spaces",
             "desc": "",
             "votes": [],
             "docs": [
@@ -3305,7 +3471,7 @@
           },
           {
             "number": "b.",
-            "name": "<strong>Case #2026-0270 - 149 Westchester Avenue</strong><br data-pasted=\"true\"><br>The Capitol Theatre &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>149 Westchester Ave &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>Port Chester, NY 10573 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<br>Anthony Gioffre, Esq.<br>Cuddy &amp; Feder LLP<br>445 Hamilton Avenue<br>White Plains, NY 10601<br><br>On the premises 149 Westchester Avenue, located in the CD-6T Zoning District, being Section: 142.30, Block: 2, Lot(s): 19 on the assessment map of the Town of Rye, New York, an application submitted by Anthony Gioffre, Esq. on behalf of The Capitol Theatre, LLC requesting installation of electronic message boards on existing marquee sign on the property.",
+            "name": "Case #2026-0270 - 149 Westchester Avenue The Capitol Theatre 149 Westchester Ave Port Chester, NY 10573 Anthony Gioffre, Esq. Cuddy & Feder LLP 445 Hamilton Avenue White Plains, NY 10601 On the premises 149 Westchester Avenue, located in the CD-6T Zoning District, being Section: 142.30, Block: 2, Lot(s): 19 on the assessment map of the Town of Rye, New York, an application submitted by Anthony Gioffre, Esq. on behalf of The Capitol Theatre, LLC requesting installation of electronic message boards on existing marquee sign on the property.",
             "desc": "",
             "votes": [],
             "docs": [
@@ -3359,7 +3525,7 @@
         "children": [
           {
             "number": "a.",
-            "name": "<strong>Case #2026-0262 - 315 Boston Post Road (Request to adjourn)</strong><br data-pasted=\"true\"><br>D&B Company                <br>315 Boston Post Road                <br>Port Chester, NY 10573            <br>                        <br>Anthony Gioffre, Esq.<br>Cuddy & Feder LLP<br>445 Hamilton Avenue<br>White Plains, NY 10601<br><br>On the premises 315 Boston Post Road, located in the CD-4MU Zoning District, being Section:142.45, Block: 1, Lot(s):15 on the assessment map of the Town of Rye, New York, an application submitted by Anthony Gioffre Esq. of Cuddy & Feder LLP on behalf of DSD Company requesting an Interpretation on whether the existing shipping containers constitute developments and improvements that require approval pursuant to the Village of Port Chester<br>Zoning Code   §345-402(A)",
+            "name": "Case #2026-0262 - 315 Boston Post Road (Request to adjourn) D&B Company 315 Boston Post Road Port Chester, NY 10573 Anthony Gioffre, Esq. Cuddy & Feder LLP 445 Hamilton Avenue White Plains, NY 10601 On the premises 315 Boston Post Road, located in the CD-4MU Zoning District, being Section:142.45, Block: 1, Lot(s):15 on the assessment map of the Town of Rye, New York, an application submitted by Anthony Gioffre Esq. of Cuddy & Feder LLP on behalf of DSD Company requesting an Interpretation on whether the existing shipping containers constitute developments and improvements that require approval pursuant to the Village of Port Chester Zoning Code §345-402(A)",
             "desc": "",
             "votes": [],
             "docs": [
@@ -3374,7 +3540,7 @@
           },
           {
             "number": "b.",
-            "name": "<strong>Case #2026-0271 - 140 Midland Avenue</strong><br data-pasted=\"true\"><br>Carpet World<br>140 Midland Avenue &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>Port Chester, NY 10573 &nbsp;<br>&nbsp; &nbsp; &nbsp;&nbsp;<br>140 Midland Avenue, LLC<br>16B Irving Avenue<br>Port Chester, NY 10573<br><br>On the premises 140 Midland Avenue, located in the CD-4MU Zoning District, being Section: 142.53, Block: 1, Lot(s): 4 on the assessment map of the Town of Rye, New York, an application submitted by David Cooper Esq and Brian Sinsabaugh, Esq. on behalf of Carpet World requesting variances for 2 additional band signs on the building frontage.",
+            "name": "Case #2026-0271 - 140 Midland Avenue Carpet World 140 Midland Avenue Port Chester, NY 10573 140 Midland Avenue, LLC 16B Irving Avenue Port Chester, NY 10573 On the premises 140 Midland Avenue, located in the CD-4MU Zoning District, being Section: 142.53, Block: 1, Lot(s): 4 on the assessment map of the Town of Rye, New York, an application submitted by David Cooper Esq and Brian Sinsabaugh, Esq. on behalf of Carpet World requesting variances for 2 additional band signs on the building frontage.",
             "desc": "",
             "votes": [],
             "docs": [
@@ -3648,7 +3814,7 @@
             "desc": "",
             "votes": [
               {
-                "motion": "Motion to Approve RFP for Consulting Services ",
+                "motion": "Motion to Approve RFP for Consulting Services",
                 "passed": true,
                 "initiator": "Sylvia Dundon",
                 "seconder": "Francis (Frank) Ferrara",
@@ -4368,7 +4534,7 @@
       },
       {
         "number": "11.",
-        "name": "Executive Session ",
+        "name": "Executive Session",
         "desc": "Executive Session",
         "votes": [
           {
