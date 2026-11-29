@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>WP&amp;R Newsroom Tools</title>
-<meta name="description" content="Tools Wausau Pilot &amp; Review built to run a small newsroom, now set up for other local newsrooms: Gavel, Revenue Desk, Election Live and custom data tools.">
+<title>Syenite Studio: tools for local newsrooms</title>
+<meta name="description" content="Tools built to run a small newsroom at Wausau Pilot &amp; Review, set up for other local newsrooms by Syenite Studio: Gavel, Revenue Desk, Election Live and custom data tools.">
 <meta property="og:title" content="Tools we built to run a small newsroom">
-<meta property="og:description" content="From Wausau Pilot &amp; Review: Gavel, Revenue Desk, Election Live and custom data tools for local newsrooms.">
+<meta property="og:description" content="From Syenite Studio, running at Wausau Pilot &amp; Review: Gavel, Revenue Desk, Election Live and custom data tools for local newsrooms.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rowanflynnpilot.github.io/wpr-newsroom-tools/">
 <meta property="og:image" content="https://rowanflynnpilot.github.io/wpr-newsroom-tools/card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Tools we built to run a small newsroom, from Wausau Pilot &amp; Review, beside Election Live's results page">
+<meta property="og:image:alt" content="Tools we built to run a small newsroom, from Syenite Studio, beside Election Live's results page">
 <meta name="twitter:card" content="summary_large_image">
 <!-- Shared by link from our emails; kept out of search results, since for.json lists the newsrooms we may contact. -->
 <meta name="robots" content="noindex, nofollow">
@@ -45,10 +45,12 @@ h1, h2, h3, h4 { text-wrap: balance }
 p, li, figcaption { text-wrap: pretty }
 .wrap { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
 
-/* WPR's flag: seal and wordmark, the tagline, the dateline, inside a thick-over-thin slate rule */
+/* The flag: Syenite Studio's name (the company that sells and runs the tools), a line naming WP&R as the newsroom they
+   run at first, and the dateline, inside WPR's thick-over-thin slate rule */
 .flag { background: var(--paper); border-top: 4px solid var(--slate); border-bottom: 1px solid var(--slate); text-align: center; padding: 16px max(16px, env(safe-area-inset-right, 0px)) 12px max(16px, env(safe-area-inset-left, 0px)) }
 .flag .lockup { display: inline-flex; align-items: center; gap: 14px; max-width: 94%; text-decoration: none }
 .flag .lockup img:first-child { flex: none }
+.flag .studio { font-family: var(--serif); font-weight: 600; font-size: clamp(30px, 5vw, 44px); line-height: 1.05; letter-spacing: -0.01em; color: var(--slate) }
 .flag .wordmark { max-height: 50px; min-width: 0; max-width: 100%; height: auto; width: auto; object-fit: contain }
 .tagline { font-size: 10px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--slate); margin-top: 8px }
 .dateline { max-width: 880px; margin: 6px auto 0; border-top: 1px solid var(--rule); padding-top: 8px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px; font-size: 10.5px; letter-spacing: 0.04em; color: var(--muted) }
@@ -312,11 +314,8 @@ p, li, figcaption { text-wrap: pretty }
 <body>
 
 <header class="flag">
-  <a class="lockup" href="https://wausaupilotandreview.com/" target="_blank" rel="noopener" aria-label="Wausau Pilot &amp; Review home">
-    <img src="wpr-typewriter-badge.png" alt="" width="62" height="62">
-    <img class="wordmark" src="https://wausaupilotandreview.com/wp-content/uploads/2024/04/WausauPilotandReviewLogo.png" alt="Wausau Pilot &amp; Review" onerror="this.hidden = true">
-  </a>
-  <div class="tagline">Where Locals Look First For News</div>
+  <a class="lockup" href="#top" aria-label="Syenite Studio"><span class="studio">Syenite Studio</span></a>
+  <div class="tagline">Tools for local newsrooms &middot; Running first at Wausau Pilot &amp; Review</div>
   <div class="dateline"><span id="today"></span><span>Wausau, Wisconsin</span></div>
 </header>
 
@@ -326,7 +325,7 @@ p, li, figcaption { text-wrap: pretty }
       <h1 id="title">Tools we built to run a small newsroom</h1>
       <p class="dek">We cover Marathon County with a small staff, so we build software to do the watching, the lead-finding and the busywork. Each one runs at WP&amp;R first, and now we set them up for other local newsrooms.</p>
       <p class="for" id="for" hidden></p>
-      <div class="acts"><a class="btn mail" href="mailto:rowan.flynn@wausaupilotandreview.com?subject=WP%26R%20newsroom%20tools">Email Rowan</a><a class="proof" href="#built">See 12 of them running at WP&amp;R</a></div>
+      <div class="acts"><a class="btn mail" href="mailto:rowan.flynn@wausaupilotandreview.com?subject=Syenite%20Studio%20newsroom%20tools">Email Rowan</a><a class="proof" href="#built">See 12 of them running at WP&amp;R</a></div>
     </div>
   </div>
   <div class="band-shot" id="hero-shot"><a href="https://rowanflynnpilot.github.io/marathon-meetings/" target="_blank" rel="noopener" aria-label="WP&amp;R&#x27;s Central Wisconsin Meeting Tracker: recent meetings by board, with a summary of each agenda, open the live page"><span class="chrome">rowanflynnpilot.github.io/marathon-meetings</span><img src="shots/meetings-1600.webp" width="1600" height="1000" alt="WP&amp;R&#x27;s Central Wisconsin Meeting Tracker: recent meetings by board, with a summary of each agenda" fetchpriority="high" decoding="async"></a></div>
@@ -533,9 +532,9 @@ p, li, figcaption { text-wrap: pretty }
     <div>
       <h2 id="close-h">Want one running at your newsroom?</h2>
       <p>Email Rowan, or reply to the email this link came in, and tell us which tool you'd like to see. We'll walk you through it on your own boards, market or county.</p>
-      <a class="btn mail" href="mailto:rowan.flynn@wausaupilotandreview.com?subject=WP%26R%20newsroom%20tools">Email Rowan</a>
+      <a class="btn mail" href="mailto:rowan.flynn@wausaupilotandreview.com?subject=Syenite%20Studio%20newsroom%20tools">Email Rowan</a>
     </div>
-    <p class="who">Built by Rowan Flynn, head of analytics at<br><a href="https://wausaupilotandreview.com/" target="_blank" rel="noopener">Wausau Pilot &amp; Review</a></p>
+    <p class="who">Built by Rowan Flynn of Syenite Studio,<br>head of analytics at <a href="https://wausaupilotandreview.com/" target="_blank" rel="noopener">Wausau Pilot &amp; Review</a></p>
   </div>
 </section>
 
@@ -543,8 +542,8 @@ p, li, figcaption { text-wrap: pretty }
   <img src="wpr-typewriter-badge.png" alt="" width="44" height="44">
   <div>
     <p>Prices are for local newsrooms. Screenshots are of WP&amp;R's live tools; the Ad Watch list is an illustration with made-up examples.</p>
-    <p>Gavel, Revenue Desk and Election Live are owned jointly by Rowan Flynn and Wausau Pilot &amp; Review.</p>
-    <p>Wausau Pilot &amp; Review &middot; 715-301-5539</p>
+    <p>Syenite Studio sets up and runs these tools for other newsrooms. Each one runs first at Wausau Pilot &amp; Review, a nonprofit newsroom in Wausau, Wisconsin.</p>
+    <p>Syenite Studio &middot; Wausau, Wisconsin</p>
   </div>
 </footer>
 
@@ -689,13 +688,13 @@ if (id && (TOOLS[tool] || tool === "coalition")) Promise.all([fetch("for.json").
   forLine.hidden = false;
   mailTo(tool === "coalition" ? `Gavel and Election Live for ${n.name}` : `${TOOLS[tool].name} for ${n.name}`);
   if (tool === "coalition") {
-    memo.innerHTML = `<dl class="memo-head"><dt>To</dt><dd><b>${esc(n.name)}</b></dd><dt>From</dt><dd>Wausau Pilot &amp; Review, Wausau, Wisconsin</dd><dt>Re</dt><dd>Gavel and Election Live for the newsrooms you support</dd></dl>
+    memo.innerHTML = `<dl class="memo-head"><dt>To</dt><dd><b>${esc(n.name)}</b></dd><dt>From</dt><dd>Syenite Studio, Wausau, Wisconsin</dd><dt>Re</dt><dd>Gavel and Election Live for the newsrooms you support</dd></dl>
       <h2 id="memo-h">What it would look like for your newsrooms</h2>
       <dl class="facts">${coalitionRows(n).filter(Boolean).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
       <div class="end"><div class="price"><b>Per newsroom</b><span>Gavel $59 a month for three boards, $129 for eight, $249 for a county. Election Live $400 to set up a county with the first election night included, then $250 a night, or $750 for all of 2027.</span></div><p>Reply to the email this link came in, and we'll set up a call. <a href="#gavel">More about Gavel</a> · <a href="#election">Election Live</a></p></div>`;
   } else {
     const T = TOOLS[tool], q = qs.filter((x) => x.product === tool).slice(-1)[0], fig = svg ? area(svg) : "";
-    memo.innerHTML = `<dl class="memo-head"><dt>To</dt><dd><b>${esc(n.name)}</b>, ${esc(n.where)}</dd><dt>From</dt><dd>Wausau Pilot &amp; Review, Wausau, Wisconsin</dd><dt>Re</dt><dd>${T.re}</dd></dl>
+    memo.innerHTML = `<dl class="memo-head"><dt>To</dt><dd><b>${esc(n.name)}</b>, ${esc(n.where)}</dd><dt>From</dt><dd>Syenite Studio, Wausau, Wisconsin</dd><dt>Re</dt><dd>${T.re}</dd></dl>
       <h2 id="memo-h">What ${T.what || T.name} would look like for you</h2>
       <div class="memo-body${fig ? " has-map" : ""}"><dl class="facts">${[...rowsFor(tool, n), q && ["What an editor said", quoteHtml(q)]].filter(Boolean).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>${fig}</div>
       ${b ? `<section class="brief-full" id="brief" aria-labelledby="brief-h"><h3 id="brief-h">Gavel's brief: ${esc(b.town)} ${esc(b.board)}, ${apDate(b.date)}</h3>
