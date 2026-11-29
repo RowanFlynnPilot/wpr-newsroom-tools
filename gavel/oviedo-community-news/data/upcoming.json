@@ -1,10 +1,59 @@
 {
   "oviedo": [
     {
+      "date": "2026-11-30",
+      "time": "5:30 PM",
+      "name": "City Council Work Session",
+      "url": "https://cityofoviedo.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=8969",
+      "source": "oviedo",
+      "preview": {
+        "overview": "The City Council is scheduled to discuss how to manage athletics field use and set rental prices. They will also receive an update on Amendment 3 and its impact on the city.",
+        "items": [
+          {
+            "item": "Athletics Field Use Agreements and Rental Pricing",
+            "why": "The council will discuss how residents and groups can use city athletic fields and what fees should be charged.",
+            "action": "discussion"
+          },
+          {
+            "item": "Amendment 3 Impact Update",
+            "why": "The council will receive an update on how Amendment 3 is affecting the city.",
+            "action": "report"
+          }
+        ],
+        "publicComment": true,
+        "closedSession": false,
+        "hearings": [],
+        "generated": "2026-11-29T23:28:26+00:00"
+      }
+    },
+    {
       "date": "2026-12-01",
       "time": "6:30 PM",
       "name": "LPA Public Hearing Meeting",
       "url": "https://cityofoviedo.primegov.com/Portal/Meeting?compiledMeetingDocumentFileId=8952",
+      "source": "oviedo",
+      "preview": {
+        "overview": "The Local Planning Agency is scheduled to hold a public hearing on changes to the Oviedo Marketplace development agreement. Residents can speak during public comment on any city matter.",
+        "items": [
+          {
+            "item": "Oviedo Marketplace planned unit development agreement amendment",
+            "why": "The agency will hear proposed changes to the development agreement and conceptual plan for Oviedo Marketplace.",
+            "action": "hearing"
+          }
+        ],
+        "publicComment": true,
+        "closedSession": false,
+        "hearings": [
+          "Ordinance No. 1779: Amendment to the Amended and Restated Planned Unit Development Development Agreement and Associated Conceptual Development Plan for the Oviedo Marketplace"
+        ],
+        "generated": "2026-11-29T23:28:26+00:00"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "time": "1:00 PM",
+      "name": "Special Magistrate",
+      "url": "https://cityofoviedo.primegov.com/public/portal",
       "source": "oviedo"
     }
   ]
