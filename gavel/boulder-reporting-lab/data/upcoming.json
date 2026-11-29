@@ -5,42 +5,244 @@
       "time": "6:30 PM",
       "name": "Local Licensing Authority",
       "url": "https://louisvilleco.portal.civicclerk.com/event/127/overview",
-      "source": "louisville"
+      "source": "louisville",
+      "preview": {
+        "overview": "The Louisville Local Licensing Authority is scheduled to vote on five business license renewals and consider three new license applications. The board will also discuss a club license renewal and a restaurant license renewal that need further direction.",
+        "items": [
+          {
+            "item": "Five business license renewals for routine approval",
+            "why": "The board is scheduled to approve renewal licenses for Little Horse Vintage, Corner Market, Old Santa Fe Mexican Grill, Shin Yuu Izakaya, and The Dab by Silverpeak marijuana store unless a board member requests separate consideration.",
+            "action": "vote"
+          },
+          {
+            "item": "Transfer of liquor license for Centennial Wine & Spirits",
+            "why": "The board is scheduled to vote on approval of a license transfer for E3 & Helen I LLC d/b/a Centennial Wine & Spirits at 324 South McCaslin Boulevard.",
+            "action": "vote"
+          },
+          {
+            "item": "New beer and wine license for Tayrona by Arepas Caribbean",
+            "why": "The board is scheduled to vote on a new beer and wine license application for Tayrona by Arepas Caribbean LLC at 956 West Cherry Street, Unit 105.",
+            "action": "vote"
+          },
+          {
+            "item": "New entertainment facility license for Choshu",
+            "why": "The board is scheduled to vote on a new entertainment facility license application for Rabbit Hole Recreation Services, Limited d/b/a Choshu at 1132 West Dillon Road, Suite 4.",
+            "action": "vote"
+          },
+          {
+            "item": "American Legion club license: discussion and direction needed",
+            "why": "The board is scheduled to discuss and provide direction on a club license for American Legion Walter Rhodes Post #111 at 1150 Pine Street.",
+            "action": "discussion"
+          },
+          {
+            "item": "Melting Pot Restaurant license renewal: discussion and direction needed",
+            "why": "The board is scheduled to discuss and provide direction on a hotel and restaurant license renewal for LSL LLC d/b/a Melting Pot Restaurant Louisville at 732 Main Street.",
+            "action": "discussion"
+          }
+        ],
+        "publicComment": true,
+        "closedSession": false,
+        "hearings": [],
+        "generated": "2026-11-29T23:26:26+00:00"
+      }
     },
     {
       "date": "2026-11-30",
       "time": "6:30 PM",
       "name": "Recreation Advisory Board",
       "url": "https://louisvilleco.portal.civicclerk.com/event/1343/overview",
-      "source": "louisville"
+      "source": "louisville",
+      "preview": {
+        "overview": "The Recreation Advisory Board is scheduled to hear updates on recreation and senior services and golf operations. The board is also scheduled to discuss and approve its 2027 work plan.",
+        "items": [
+          {
+            "item": "2027 Board Work Plan",
+            "why": "The board is being asked to approve its priorities and activities for the coming year.",
+            "action": "vote"
+          },
+          {
+            "item": "Recreation & Senior Services Update",
+            "why": "Staff will report on programs and activities at the Recreation and Senior Center.",
+            "action": "report"
+          },
+          {
+            "item": "Golf Update",
+            "why": "Staff will report on golf course operations and activities.",
+            "action": "report"
+          }
+        ],
+        "publicComment": true,
+        "closedSession": false,
+        "hearings": [],
+        "generated": "2026-11-29T23:26:26+00:00"
+      }
     },
     {
       "date": "2026-12-01",
       "time": "6:00 PM",
       "name": "City Council Meeting",
       "url": "https://louisvilleco.portal.civicclerk.com/event/50/overview",
-      "source": "louisville"
+      "source": "louisville",
+      "preview": {
+        "overview": "City Council is scheduled to hold two public hearings on changes to city rules: one about appointing a hearing officer for licensing decisions, and another about how boards and commissions operate. Council will also consider appointing residents to open board and commission seats.",
+        "items": [
+          {
+            "item": "Ordinance No. 1939: Appoint a hearing officer for licensing decisions",
+            "why": "Council is scheduled to vote on amending city rules to allow appointment of a hearing officer to make licensing decisions.",
+            "action": "vote"
+          },
+          {
+            "item": "Ordinance No. 1940: Amend rules governing boards and commissions",
+            "why": "Council is scheduled to vote on changing how city boards and commissions operate under city rules.",
+            "action": "vote"
+          },
+          {
+            "item": "Appoint residents to board and commission vacancies",
+            "why": "Council will consider recommendations from a committee on which applicants to appoint or interview for open board and commission positions.",
+            "action": "discussion"
+          },
+          {
+            "item": "Set the city's 2027 legislative agenda",
+            "why": "Council will discuss what state and local legislative issues to prioritize in 2027. No final decisions will be made at this meeting.",
+            "action": "discussion"
+          },
+          {
+            "item": "Four routine city contracts and grants",
+            "why": "Council is scheduled to approve a $45,000 wildfire risk grant, a $181,024 plumbing repair contract, a $3,076,274 services agreement with a police technology company, and a $186,500 business assistance agreement.",
+            "action": "vote"
+          }
+        ],
+        "publicComment": true,
+        "closedSession": true,
+        "hearings": [
+          "Ordinance No. 1939: Appoint a hearing officer for licensing decisions",
+          "Ordinance No. 1940: Amend rules governing boards and commissions"
+        ],
+        "generated": "2026-11-29T23:26:26+00:00"
+      }
     },
     {
       "date": "2026-12-02",
       "time": "5:30 PM",
       "name": "Bee City Subcommittee",
       "url": "https://louisvilleco.portal.civicclerk.com/event/1394/overview",
-      "source": "louisville"
+      "source": "louisville",
+      "preview": {
+        "overview": "The Bee City Subcommittee is scheduled to discuss the board's budget request for 2027 and weigh in on pesticide-free plants for parks. The board will also consider recommending a merger of two city committees to City Council.",
+        "items": [
+          {
+            "item": "Recommend merger of two parks and landscaping committees to City Council",
+            "why": "City Council is requesting the board's recommendation on merging the Parks and Public Landscaping Advisory Board and another board before December 15.",
+            "action": "discussion"
+          },
+          {
+            "item": "Budget proposal for Louisville Bee City USA Committee for 2027",
+            "why": "The board will discuss sending a memo to City Council asking to include the Bee City Committee's budget proposal in the 2027 city budget.",
+            "action": "discussion"
+          },
+          {
+            "item": "Support pesticide-free plants for parks landscaping",
+            "why": "The board will discuss sending a memo to City Council supporting the purchase of plants without pesticides for city parks.",
+            "action": "discussion"
+          },
+          {
+            "item": "Update Louisville Integrated Weed Management Plan",
+            "why": "The board will discuss asking City Council to prioritize updating the weed management plan and to provide input on selecting a consultant.",
+            "action": "discussion"
+          },
+          {
+            "item": "Clarify Bee City Advisory Board structure with City Council",
+            "why": "The board will discuss sending a memo to City Council requesting clarification on how the Bee City Advisory Board should be organized.",
+            "action": "discussion"
+          },
+          {
+            "item": "Review 2026 Bee City work plan and goal achievements",
+            "why": "The board will discuss establishing the work plan for the Bee City USA Committee and reviewing what goals it accomplished in 2026.",
+            "action": "discussion"
+          }
+        ],
+        "publicComment": true,
+        "closedSession": false,
+        "hearings": [],
+        "generated": "2026-11-29T23:26:26+00:00"
+      }
     },
     {
       "date": "2026-12-02",
       "time": "6:30 PM",
       "name": "Parks & Public Landscaping Advisory Board",
       "url": "https://louisvilleco.portal.civicclerk.com/event/1329/overview",
-      "source": "louisville"
+      "source": "louisville",
+      "preview": {
+        "overview": "The Parks & Public Landscaping Advisory Board will discuss whether to merge with another city board and review accomplishments and plans for 2026-2027. Two contracts related to park irrigation and management are also moving to City Council.",
+        "items": [
+          {
+            "item": "PPLAB and RAB merger recommendation for City Council",
+            "why": "The board will discuss whether to recommend merging the Parks & Public Landscaping Advisory Board with the RAB (Recreation Advisory Board) before City Council votes on December 15th.",
+            "action": "discussion"
+          },
+          {
+            "item": "Review PPLAB and Bee City accomplishments and 2026-2027 work plan",
+            "why": "The board will review what it accomplished and what it plans to do next year, including work related to Louisville's Bee City designation.",
+            "action": "discussion"
+          },
+          {
+            "item": "Park DXi Smart Irrigation Controller Phase III",
+            "why": "City Council will decide on December 15th whether to approve this phase of a smart irrigation system for parks. The board is being informed.",
+            "action": "report"
+          },
+          {
+            "item": "Park Asset and Work Management Contract",
+            "why": "City Council will decide on December 15th whether to approve this contract for managing park assets and work. The board is being informed.",
+            "action": "report"
+          },
+          {
+            "item": "Bee City Art Contest presentation and web page article",
+            "why": "The board will review a presentation about the Bee City Art Contest for City Council and an article for the city website.",
+            "action": "discussion"
+          },
+          {
+            "item": "2025 Work Plan Draft",
+            "why": "The board will review its draft work plan for 2025.",
+            "action": "report"
+          }
+        ],
+        "publicComment": true,
+        "closedSession": false,
+        "hearings": [],
+        "generated": "2026-11-29T23:26:26+00:00"
+      }
     },
     {
       "date": "2026-12-03",
       "time": "6:00 PM",
       "name": "Youth Advisory Board",
       "url": "https://louisvilleco.portal.civicclerk.com/event/1432/overview",
-      "source": "louisville"
+      "source": "louisville",
+      "preview": {
+        "overview": "The Youth Advisory Board is scheduled to hear from a Louisville police crime prevention specialist and make decisions about an annual project. Residents can attend in person or online to comment.",
+        "items": [
+          {
+            "item": "Visit from Crime Prevention Specialist Scott Moore",
+            "why": "A Louisville Police Department crime prevention specialist will visit the board to discuss crime prevention.",
+            "action": "report"
+          },
+          {
+            "item": "Annual Project — Make decisions, begin planning",
+            "why": "The board is scheduled to make decisions about an annual project and begin planning for it.",
+            "action": "discussion"
+          },
+          {
+            "item": "Meeting Location Updates",
+            "why": "Staff will report on updates to the board's meeting location.",
+            "action": "report"
+          }
+        ],
+        "publicComment": true,
+        "closedSession": false,
+        "hearings": [],
+        "generated": "2026-11-29T23:26:26+00:00"
+      }
     },
     {
       "date": "2026-12-08",
@@ -93,6 +295,13 @@
     },
     {
       "date": "2026-12-16",
+      "time": "8:00 AM",
+      "name": "Revitalization Commission - Special Meeting",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/1441/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2026-12-16",
       "time": "6:30 PM",
       "name": "Board of Adjustment",
       "url": "https://louisvilleco.portal.civicclerk.com/event/1240/overview",
@@ -103,6 +312,83 @@
       "time": "6:30 PM",
       "name": "Cultural Advisory Board",
       "url": "https://louisvilleco.portal.civicclerk.com/event/1270/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "6:30 PM",
+      "name": "Sustainability Advisory Board",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/1370/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "4:00 PM",
+      "name": "City Council Finance Committee",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/139/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2026-12-21",
+      "time": "6:30 PM",
+      "name": "Historic Preservation Commission",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/1285/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "8:00 AM",
+      "name": "HOLD - CITY COUNCIL ITEMS",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/109/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "6:30 PM",
+      "name": "Local Licensing Authority",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/128/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "6:30 PM",
+      "name": "Recreation Advisory Board",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/1344/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "6:00 PM",
+      "name": "City Council Meeting",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/55/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "5:30 PM",
+      "name": "Bee City Subcommittee",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/1395/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "6:30 PM",
+      "name": "Parks & Public Landscaping Advisory Board",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/1330/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "8:00 AM",
+      "name": "Revitalization Commission",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/1359/overview",
+      "source": "louisville"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "6:30 PM",
+      "name": "Building Code Board of Appeals",
+      "url": "https://louisvilleco.portal.civicclerk.com/event/1256/overview",
       "source": "louisville"
     }
   ]
