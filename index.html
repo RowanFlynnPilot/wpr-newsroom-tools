@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Syenite Studio: tools for local newsrooms</title>
-<meta name="description" content="Tools built to run a small newsroom at Wausau Pilot &amp; Review, set up for other local newsrooms by Syenite Studio: Gavel, Revenue Desk, Election Live and custom data tools.">
+<meta name="description" content="Tools built to run a small newsroom at Wausau Pilot &amp; Review, set up for other local newsrooms by Syenite Studio: Gavel, Election Live and custom data tools.">
 <meta property="og:title" content="Tools we built to run a small newsroom">
-<meta property="og:description" content="From Syenite Studio, running at Wausau Pilot &amp; Review: Gavel, Revenue Desk, Election Live and custom data tools for local newsrooms.">
+<meta property="og:description" content="From Syenite Studio, running at Wausau Pilot &amp; Review: Gavel, Election Live and custom data tools for local newsrooms.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rowanflynnpilot.github.io/wpr-newsroom-tools/">
 <meta property="og:image" content="https://rowanflynnpilot.github.io/wpr-newsroom-tools/card.jpg">
@@ -339,10 +339,10 @@ p, li, figcaption { text-wrap: pretty }
     <a class="rate" href="#gavel"><b>Gavel: three boards</b><span>Any three you cover, such as the council, school board and plan commission, item by item</span><span class="amt">$59<small>a month</small></span></a>
     <a class="rate" href="#gavel"><b>Gavel: eight boards</b><span>Up to eight boards across your coverage area, in one city or several</span><span class="amt">$129<small>a month</small></span></a>
     <a class="rate" href="#gavel"><b>Gavel: the county</b><span>Every municipality and district in your area that Gavel can read, up to 20 boards</span><span class="amt">$249<small>a month</small></span></a>
-    <a class="rate" href="#revenue"><b>Revenue Desk</b><span>Ad leads and a sales system. One new advertiser in 90 days, or the next 90 are free</span><span class="amt">$125<small>a month</small></span></a>
     <a class="rate" href="#election"><b>Election Live</b><span>Set up for your county, first election night included, then each night after</span><span class="amt">$400<small>then $250 a night</small></span></a>
     <a class="rate" href="#election"><b>Election Live, all 2027</b><span>Every 2027 election night in your county, setup included</span><span class="amt">$750<small>per county</small></span></a>
     <a class="rate" href="#data"><b>Data tools</b><span>The Watch Ledger for your state. Any other tracker is quoted after a free look at your records</span><span class="amt">$2,000<small>plus $50 a month</small></span></a>
+    <a class="rate" href="#revenue"><b>Revenue Desk</b><span>Ad leads from local radio, and a place to work them</span><span class="amt soft">Coming soon</span></a>
     <a class="rate" href="#jobs"><b>Jobs board</b><span>Paid job postings on your site, each one reviewed by you</span><span class="amt soft">Coming soon</span></a>
     <a class="rate" href="#contest"><b>Contest engine</b><span>Reader contests with sponsors</span><span class="amt soft">Coming soon</span></a>
     <p class="rates-note">Billing starts the day a tool is live on your site, not before. Monthly tools are month to month: cancel any time, and your price holds for 12 months.</p>
@@ -352,7 +352,7 @@ p, li, figcaption { text-wrap: pretty }
 
 <div class="bar">
   <div class="wrap">
-    <nav aria-label="Tools"><a href="#gavel">Gavel</a><a href="#revenue">Revenue Desk</a><a href="#election">Election Live</a><a href="#data">Data tools</a><a class="soon" href="#jobs">Jobs board</a><a class="soon" href="#contest">Contest engine</a><a href="#built">Built at WP&amp;R</a></nav>
+    <nav aria-label="Tools"><a href="#gavel">Gavel</a><a href="#election">Election Live</a><a href="#data">Data tools</a><a class="soon" href="#revenue">Revenue Desk</a><a class="soon" href="#jobs">Jobs board</a><a class="soon" href="#contest">Contest engine</a><a href="#built">Built at WP&amp;R</a></nav>
   </div>
 </div>
 
@@ -387,15 +387,13 @@ p, li, figcaption { text-wrap: pretty }
     <div class="copy">
       <p class="sent">From our email</p>
       <h2>Revenue Desk</h2>
-      <p class="what">A whole ad-sales system for a newsroom with one salesperson, or none.</p>
-      <p class="runs">Ad Watch has run on Wausau stations since late August, every week</p>
+      <p class="what">Ad leads for a newsroom with one salesperson, or none.</p>
+      <p class="runs">Ad Watch has run on Wausau stations since late August</p>
       <ul>
-        <li><b>Ad Watch</b> records local radio during drive time, transcribes the ads and sends a weekly list of businesses already paying to advertise: warm leads.</li>
-        <li><b>Sales Desk</b> keeps every contact, follow-up and package in one place.</li>
-        <li>Selling guides by category (banks, law firms, auto dealers, home services) with pitch mock-ups of real ads on your pages.</li>
-        <li>A results report for each sponsor after a run, for renewals.</li>
+        <li><b>Ad Watch</b> records local radio during drive time, transcribes the ads and lists the businesses already paying to advertise: warm leads.</li>
+        <li><b>Sales Desk</b> keeps every contact and follow-up in one place.</li>
       </ul>
-      <div class="price"><b>$125</b><span>a month. If your first 90 days don't bring at least one new advertiser, a business that hasn't bought from you in the past year, the next 90 are free.</span></div>
+      <div class="price"><b>Coming soon</b><span>We're proving it on our own ad sales first. We'll open it to other newsrooms once it has brought WP&amp;R a new advertiser.</span></div>
     </div>
     <figure class="sample">
       <figcaption>A sample Ad Watch list, for illustration</figcaption>
@@ -620,7 +618,7 @@ if (tour && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-mo
   new IntersectionObserver(([e]) => { if (e.isIntersecting) tour.play().catch(() => {}); else tour.pause(); }, { threshold: 0.4 }).observe(tour);
 const TOOLS = {
   gavel: { name: "Gavel", re: "Gavel for the boards you cover", price: "$59", per: "a month for three boards; $129 for eight, $249 for the county" },
-  revenue: { name: "Revenue Desk", re: "Revenue Desk for your ad sales", price: "$125", per: "a month. One new advertiser in your first 90 days (a business that hasn't bought from you in the past year), or the next 90 are free" },
+  revenue: { name: "Revenue Desk", re: "Revenue Desk for your ad sales", price: "Coming soon", per: "We're proving it on WP&R's own ad sales first, and we'll open it to other newsrooms once it has brought WP&R a new advertiser" },
   election: { name: "Election Live", re: "Election Live for your county", price: "$400", per: "to set up your county, first election night included, then $250 a night; or $750 for every 2027 election night" },
   data: { name: "Data tools", what: "a tracker", re: "A tracker built on the records you cover", price: "$2,000", per: "for the Watch Ledger in your state, plus $50 a month to keep it current; other trackers quoted after a free look at your records" },
   jobs: { name: "Jobs board", re: "A paid job board for your site", price: "$75", per: "a month, once WP&R's own board is open to employers; what employers pay for postings is yours" },
