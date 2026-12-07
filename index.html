@@ -240,6 +240,15 @@ p, li, figcaption { text-wrap: pretty }
 .rail b a:hover { text-decoration: underline; text-underline-offset: 3px }
 .rail p { margin-top: 4px; font-size: 14px; color: var(--muted); line-height: 1.45 }
 
+/* "Does Gavel read my town?": one field and its answer, from tools/towns.json (score_news.py writes it each week) */
+.town { margin: 18px 0 4px; padding: 16px 18px; background: var(--wash); border-left: 4px solid var(--teal) }
+.town label { display: block; font-family: var(--serif); font-weight: 600; font-size: 19px; margin-bottom: 10px }
+.town-row { display: flex; gap: 8px }
+.town input { flex: 1; min-width: 0; min-height: 46px; padding: 0 12px; font: inherit; font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid var(--slate); border-radius: 3px }
+.town button { min-height: 46px; padding: 0 20px; font: inherit; font-weight: 700; color: #fff; background: var(--teal-deep); border: 0; border-radius: 3px; cursor: pointer }
+.town button:hover { background: var(--slate) }
+.town-out { margin-top: 10px; font-size: 16px; min-height: 1.6em }
+.town-out b { color: var(--teal-deep) }
 /* Coming soon */
 .soon-note { background: var(--paper); padding: 18px 22px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 20px; align-items: baseline; scroll-margin-top: 72px }
 .soon-note h2 { font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1 }
@@ -276,6 +285,9 @@ p, li, figcaption { text-wrap: pretty }
   .band-shot { position: relative; top: auto; bottom: auto; left: auto; right: auto; height: 300px; margin: 36px 0 0 max(16px, env(safe-area-inset-left, 0px)) }
   .band-shot img { width: max(100%, 640px) }
   .band-shot.is-panel { right: auto; height: auto; margin-right: max(16px, env(safe-area-inset-right, 0px)); padding-bottom: 40px }
+  /* On a phone, a newsroom's own meeting brief comes before our introduction, so their town is on the first screen. */
+  .band.has-brief .dek { display: none }
+  .band.has-brief .band-shot { margin-top: 24px }
   .band-shot .count { bottom: 20px }
   .memo { margin-top: 26px }
 }
@@ -362,7 +374,7 @@ p, li, figcaption { text-wrap: pretty }
       <p class="sent">From our email</p>
       <h2>Gavel</h2>
       <p class="what">A meetings page for your readers, with your name on it, and a look at every agenda before the meeting.</p>
-      <p class="runs">Grew out of the meeting tracker WP&amp;R runs on its own site for Marathon County government</p>
+      <p class="runs">Runs WP&amp;R's own meeting tracker, which covered 68 meetings of 10 local governments and school boards in November</p>
       <ul>
         <li>Reads each agenda as soon as it's posted on the portals cities and counties already use, such as CivicClerk, Legistar, PrimeGov, CivicPlus AgendaCenter and BoardBook, so you know what's coming before the meeting.</li>
         <li>Summarizes each meeting item by item, with the votes where the portal records them, and transcribes meeting video posted to YouTube.</li>
@@ -371,6 +383,11 @@ p, li, figcaption { text-wrap: pretty }
         <li>Makes a "Meetings this week" graphic and a draft roundup for your newsletter every week.</li>
       </ul>
       <p class="how">We set it up for the boards you cover and run it for you. There's nothing to install.</p>
+      <form class="town" id="town-form">
+        <label for="town-in">Does Gavel already read your town?</label>
+        <div class="town-row"><input id="town-in" type="text" autocomplete="off" spellcheck="false" placeholder="Louisville, CO"><button type="submit">Check</button></div>
+        <p class="town-out" id="town-out" role="status"></p>
+      </form>
       <ul class="plans">
         <li><b>$59<small>a month</small></b><span><b>Three boards.</b> Any three you cover, such as the council, the school board and the plan commission, item by item, with the votes where the portal posts them.</span></li>
         <li><b>$129<small>a month</small></b><span><b>Eight boards.</b> Up to eight across your coverage area, in one city or several.</span></li>
@@ -378,7 +395,7 @@ p, li, figcaption { text-wrap: pretty }
       </ul>
     </div>
     <figure class="sample">
-      <a class="shot" href="https://rowanflynnpilot.github.io/marathon-meetings/" target="_blank" rel="noopener" aria-label="WP&amp;R&#x27;s Central Wisconsin Meeting Tracker: recent meetings by board, with a summary of each agenda, open the live page"><span class="chrome">rowanflynnpilot.github.io/marathon-meetings</span><img src="shots/meetings.webp" width="960" height="600" srcset="shots/meetings.webp 960w, shots/meetings-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 94px), 534px" alt="WP&amp;R&#x27;s Central Wisconsin Meeting Tracker: recent meetings by board, with a summary of each agenda" loading="lazy" decoding="async"></a>
+      <a class="shot" href="https://rowanflynnpilot.github.io/marathon-meetings/" target="_blank" rel="noopener" aria-label="WP&amp;R&#x27;s Central Wisconsin Meeting Tracker: recent meetings by board, with a summary of each agenda, open the live page"><span class="chrome">rowanflynnpilot.github.io/marathon-meetings</span><video class="tour" src="shots/gavel-tour.mp4" poster="shots/gavel-tour.webp" width="960" height="600" muted loop playsinline preload="none" aria-hidden="true"></video></a>
       <figcaption class="live">WP&amp;R's meeting tracker for central Wisconsin, live. <a href="https://rowanflynnpilot.github.io/marathon-meetings/" target="_blank" rel="noopener">Open it</a></figcaption>
     </figure>
   </article>
@@ -583,7 +600,7 @@ const whatHappened = (b) => b.voted ? "What happened" : "On the agenda";
 const live = tool === "gavel" && id ? fetch(`gavel/${encodeURIComponent(id)}/instance.json`).then((r) => r.ok ? r.json() : null).catch(() => null) : Promise.resolve(null);
 if (tool === "gavel" && id) { hero.style.visibility = "hidden";
   brief.then((b) => {
-    if (b) { hero.classList.add("is-panel", "is-brief");
+    if (b) { hero.classList.add("is-panel", "is-brief"); hero.closest(".band").classList.add("has-brief");
       hero.innerHTML = `<p class="cap">Gavel's brief of a meeting near you, from ${b.voted ? "the posted agenda and vote records" : ["PrimeGov", "AgendaCenter"].includes(b.vendor) ? "the posted agenda" : "the posted agenda, before the votes were posted"}</p>
         <article class="panel brief-card"><div class="panel-head"><b>${esc(b.town)} ${esc(b.board)}</b><span>${apDate(b.date)}</span></div>
         <p class="ov">${esc(b.overview)}</p><p class="k">${whatHappened(b)}</p><ul>${b.actions.slice(0, 2).map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
@@ -612,10 +629,32 @@ if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: re
   const seen = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); seen.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
   parts.forEach((el) => { el.classList.add("rise"); el.style.setProperty("--d", `${[...el.parentElement.children].indexOf(el) * 90}ms`); seen.observe(el); });
 }
-// The Election Live tour plays while it's on screen, unless the reader has asked for less motion.
-const tour = document.querySelector("video.tour");
-if (tour && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches)
-  new IntersectionObserver(([e]) => { if (e.isIntersecting) tour.play().catch(() => {}); else tour.pause(); }, { threshold: 0.4 }).observe(tour);
+// Each tour plays while it's on screen and rests otherwise.
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const tours = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause(); }), { threshold: 0.4 });
+  document.querySelectorAll("video.tour").forEach((v) => tours.observe(v)); }
+// "Does Gavel already read your town?" The list is every town the pipeline has checked on the portals Gavel reads,
+// keyed the way the portals spell a town in their addresses (louisvilleco), with its meetings in the past 30 days.
+const ST = { alabama: "al", alaska: "ak", arizona: "az", arkansas: "ar", california: "ca", colorado: "co", connecticut: "ct", delaware: "de", florida: "fl", georgia: "ga", hawaii: "hi", idaho: "id", illinois: "il", indiana: "in", iowa: "ia", kansas: "ks", kentucky: "ky", louisiana: "la", maine: "me", maryland: "md", massachusetts: "ma", michigan: "mi", minnesota: "mn", mississippi: "ms", missouri: "mo", montana: "mt", nebraska: "ne", nevada: "nv", "new hampshire": "nh", "new jersey": "nj", "new mexico": "nm", "new york": "ny", "north carolina": "nc", "north dakota": "nd", ohio: "oh", oklahoma: "ok", oregon: "or", pennsylvania: "pa", "rhode island": "ri", "south carolina": "sc", "south dakota": "sd", tennessee: "tn", texas: "tx", utah: "ut", vermont: "vt", virginia: "va", washington: "wa", "west virginia": "wv", wisconsin: "wi", wyoming: "wy", "district of columbia": "dc" };
+const CODES = new Set(Object.values(ST));
+let towns = null;
+document.getElementById("town-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const out = document.getElementById("town-out"), raw = document.getElementById("town-in").value.trim();
+  const plain = raw.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\./g, "");
+  // "Louisville, CO", "Louisville CO" or "Louisville, Colorado"
+  const m = plain.match(/^(.+?)[,\s]+([a-z]{2}|[a-z]+(?: [a-z]+){0,2})$/), st = m && (CODES.has(m[2]) ? m[2] : ST[m[2]]);
+  if (!st) { out.textContent = raw ? "Add the state, like \"Louisville, CO\"." : "Type your town and state."; return; }
+  if (!towns) { out.textContent = "Checking…"; towns = await fetch("towns.json").then((r) => r.ok ? r.json() : null).catch(() => null); }
+  const mail = document.querySelector(".btn.mail").href.split("?")[0] + "?subject=" + encodeURIComponent(`Gavel for ${raw}`);
+  if (!towns) { out.innerHTML = `We couldn't load the list just now. ${link(mail, "Email us")} and we'll check.`; return; }
+  const name = raw.replace(/[,\s]+[A-Za-z. ]+$/, "").trim().replace(/^[a-z]|(?<=[\s-])[a-z]/g, (c) => c.toUpperCase()), k = (t) => t.replace(/[^a-z0-9]/g, "") + st;
+  const tries = [m[1], m[1].replace(/\bst\b/, "saint"), m[1].replace(/\bsaint\b/, "st"), m[1].replace(/\bmt\b/, "mount"), m[1].replace(/\bft\b/, "fort"), m[1].replace(/^(city|town|village) of /, "")].map(k);
+  const hit = tries.find((x) => x in towns), v = hit ? towns[hit] : undefined;
+  out.innerHTML = v ? `<b>Yes.</b> ${esc(name)} posts its meetings on ${esc(v[0])}, which Gavel already reads${v[1] ? `: ${apNum(v[1])} ${v[1] === 1 ? "meeting" : "meetings"} in the past month` : ""}.`
+    : v === 0 ? `<b>Not yet.</b> We looked, and ${esc(name)}'s own boards aren't on CivicClerk, Legistar, PrimeGov or AgendaCenter. ${link(mail, "Tell us where they post")} and we'll see what it would take.`
+    : `We haven't looked at ${esc(name)} yet. ${link(mail, "Email us")} and we will.`;
+});
 const TOOLS = {
   gavel: { name: "Gavel", re: "Gavel for the boards you cover", price: "$59", per: "a month for three boards; $129 for eight, $249 for the county" },
   revenue: { name: "Revenue Desk", re: "Revenue Desk for your ad sales", price: "Coming soon", per: "We're proving it on WP&R's own ad sales first, and we'll open it to other newsrooms once it has brought WP&R a new advertiser" },
