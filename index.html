@@ -253,6 +253,7 @@ p, li, figcaption { text-wrap: pretty }
 .soon-note { background: var(--paper); padding: 18px 22px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 20px; align-items: baseline; scroll-margin-top: 72px }
 .soon-note h2 { font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1 }
 .soon-note p { color: var(--muted); font-size: 16px; max-width: 70ch }
+.soon-note p + p { grid-column: 2 }
 .soon-note.arrived { outline: 3px solid var(--teal); outline-offset: -3px }
 /* Editors' own words, each quoted with their OK (tools/quotes.json); hidden until there is one. */
 .said { display: grid; gap: 14px }
@@ -312,6 +313,7 @@ p, li, figcaption { text-wrap: pretty }
   .bar a[href="#built"] { margin-left: 0 }
   .ledgers { grid-template-columns: 1fr }
   .soon-note { grid-template-columns: 1fr }
+  .soon-note p + p { grid-column: 1 }
 }
 @media (max-width: 520px) { .band-shot { height: 240px } }
 @media (prefers-reduced-motion: reduce) {
