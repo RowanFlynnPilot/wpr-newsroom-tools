@@ -349,8 +349,8 @@ p, li, figcaption { text-wrap: pretty }
   <section class="rates" aria-labelledby="rates-h">
     <div class="rates-head"><h2 id="rates-h">Rate card</h2><p>What each tool costs a local newsroom</p></div>
     <a class="rate" href="#gavel"><b>Gavel: three boards</b><span>Any three you cover, such as the council, school board and plan commission, item by item</span><span class="amt">$59<small>a month</small></span></a>
-    <a class="rate" href="#gavel"><b>Gavel: eight boards</b><span>Up to eight boards across your coverage area, in one city or several</span><span class="amt">$129<small>a month</small></span></a>
-    <a class="rate" href="#gavel"><b>Gavel: the county</b><span>Every municipality and district in your area that Gavel can read, up to 20 boards</span><span class="amt">$249<small>a month</small></span></a>
+    <a class="rate" href="#gavel"><b>Gavel: eight boards</b><span>Up to eight boards across your coverage area, in one city or several</span><span class="amt">$99<small>a month</small></span></a>
+    <a class="rate" href="#gavel"><b>Gavel: the county</b><span>Every municipality and district in your area that Gavel can read, up to 20 boards</span><span class="amt">$199<small>a month</small></span></a>
     <a class="rate" href="#election"><b>Election Live</b><span>Set up for your county, first election night included, then each night after</span><span class="amt">$400<small>then $250 a night</small></span></a>
     <a class="rate" href="#election"><b>Election Live, all 2027</b><span>Every 2027 election night in your county, setup included</span><span class="amt">$750<small>per county</small></span></a>
     <a class="rate" href="#data"><b>Data tools</b><span>The Watch Ledger for your state. Any other tracker is quoted after a free look at your records</span><span class="amt">$2,000<small>plus $50 a month</small></span></a>
@@ -390,8 +390,8 @@ p, li, figcaption { text-wrap: pretty }
       </form>
       <ul class="plans">
         <li><b>$59<small>a month</small></b><span><b>Three boards.</b> Any three you cover, such as the council, the school board and the plan commission, item by item, with the votes where the portal posts them.</span></li>
-        <li><b>$129<small>a month</small></b><span><b>Eight boards.</b> Up to eight across your coverage area, in one city or several.</span></li>
-        <li><b>$249<small>a month</small></b><span><b>The county.</b> Every municipality and district in your area that Gavel can read, up to 20 boards.</span></li>
+        <li><b>$99<small>a month</small></b><span><b>Eight boards.</b> Up to eight across your coverage area, in one city or several.</span></li>
+        <li><b>$199<small>a month</small></b><span><b>The county.</b> Every municipality and district in your area that Gavel can read, up to 20 boards.</span></li>
       </ul>
     </div>
     <figure class="sample">
@@ -656,7 +656,7 @@ document.getElementById("town-form").addEventListener("submit", async (e) => {
     : `We haven't looked at ${esc(name)} yet. ${link(mail, "Email us")} and we will.`;
 });
 const TOOLS = {
-  gavel: { name: "Gavel", re: "Gavel for the boards you cover", price: "$59", per: "a month for three boards; $129 for eight, $249 for the county" },
+  gavel: { name: "Gavel", re: "Gavel for the boards you cover", price: "$59", per: "a month for three boards; $99 for eight, $199 for the county" },
   revenue: { name: "Revenue Desk", re: "Revenue Desk for your ad sales", price: "Coming soon", per: "We're proving it on WP&R's own ad sales first, and we'll open it to other newsrooms once it has brought WP&R a new advertiser" },
   election: { name: "Election Live", re: "Election Live for your county", price: "$400", per: "to set up your county, first election night included, then $250 a night; or $750 for every 2027 election night" },
   data: { name: "Data tools", what: "a tracker", re: "A tracker built on the records you cover", price: "$2,000", per: "for the Watch Ledger in your state, plus $50 a month to keep it current; other trackers quoted after a free look at your records" },
@@ -731,7 +731,7 @@ if (id && (TOOLS[tool] || tool === "coalition")) Promise.all([fetch("for.json").
     memo.innerHTML = `<dl class="memo-head"><dt>To</dt><dd><b>${esc(n.name)}</b></dd><dt>From</dt><dd>Syenite Studio, Wausau, Wisconsin</dd><dt>Re</dt><dd>Gavel and Election Live for the newsrooms you support</dd></dl>
       <h2 id="memo-h">What it would look like for your newsrooms</h2>
       <dl class="facts">${coalitionRows(n).filter(Boolean).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
-      <div class="end"><div class="price"><b>Per newsroom</b><span>Gavel $59 a month for three boards, $129 for eight, $249 for a county. Election Live $400 to set up a county with the first election night included, then $250 a night, or $750 for all of 2027.</span></div><p>Reply to the email this link came in, and we'll set up a call. <a href="#gavel">More about Gavel</a> · <a href="#election">Election Live</a></p></div>`;
+      <div class="end"><div class="price"><b>Per newsroom</b><span>Gavel $59 a month for three boards, $99 for eight, $199 for a county. Election Live $400 to set up a county with the first election night included, then $250 a night, or $750 for all of 2027.</span></div><p>Reply to the email this link came in, and we'll set up a call. <a href="#gavel">More about Gavel</a> · <a href="#election">Election Live</a></p></div>`;
   } else {
     const T = TOOLS[tool], q = qs.filter((x) => x.product === tool).slice(-1)[0], fig = svg ? area(svg) : "";
     memo.innerHTML = `<dl class="memo-head"><dt>To</dt><dd><b>${esc(n.name)}</b>, ${esc(n.where)}</dd><dt>From</dt><dd>Syenite Studio, Wausau, Wisconsin</dd><dt>Re</dt><dd>${T.re}</dd></dl>
