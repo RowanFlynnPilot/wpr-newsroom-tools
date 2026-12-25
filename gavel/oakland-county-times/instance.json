@@ -1,0 +1,66 @@
+{
+  "instance": {
+    "name": "Berkley Meetings",
+    "newsroom": "Oakland County Times",
+    "newsroom_url": "https://oaklandcounty115.com/",
+    "region": "Berkley, Michigan",
+    "timezone": "America/New_York",
+    "max_meetings": 50,
+    "date_cutoff": "",
+    "skip_ids": [],
+    "tracker_page_url": "https://rowanflynnpilot.github.io/wpr-newsroom-tools/gavel/oakland-county-times/",
+    "tagline": "A SAMPLE PAGE SET UP BY SYENITE STUDIO"
+  },
+  "seo": {
+    "pages_base_url": "https://rowanflynnpilot.github.io/wpr-newsroom-tools/gavel/oakland-county-times/",
+    "noindex": true
+  },
+  "theme": {
+    "primary": "#49a515",
+    "primary_dark": "#398110",
+    "background": "#FAF8F3",
+    "ink": "#1A1209",
+    "divider": "#E3DED3",
+    "font_display": "Bebas Neue",
+    "font_headline": "Playfair Display",
+    "font_body": "Lora",
+    "font_data": "monospace",
+    "logo": "assets/logo.webp"
+  },
+  "jurisdictions": [
+    {
+      "key": "berkley",
+      "name": "Berkley",
+      "short": "BERKLEY",
+      "accent": "#49a515",
+      "doc_host": "berkleymi.portal.civicclerk.com",
+      "avatar": "assets/avatar.png",
+      "calendar_url": "https://berkleymi.portal.civicclerk.com",
+      "video": null,
+      "agendas": {
+        "adapter": "civicclerk",
+        "api_base": "https://berkleymi.api.civicclerk.com/v1",
+        "portal": "https://berkleymi.portal.civicclerk.com",
+        "days_ahead": 45
+      },
+      "title_strip_patterns": [
+        "^((City|Town|Village) of\\s+)?Berkley\\s+"
+      ],
+      "committee_map": {
+        "berkley city council": "City Council",
+        "berkley town council": "Town Council",
+        "berkley village board": "Village Board",
+        "berkley board of trustees": "Board of Trustees",
+        "berkley city commission": "City Commission",
+        "berkley board of aldermen": "Board of Aldermen",
+        "berkley common council": "Common Council",
+        "berkley board of selectmen": "Board of Selectmen",
+        "berkley select board": "Select Board",
+        "berkley borough council": "Borough Council",
+        "berkley township committee": "Township Committee",
+        "berkley board of supervisors": "Board of Supervisors"
+      }
+    }
+  ],
+  "committee_styles": {}
+}

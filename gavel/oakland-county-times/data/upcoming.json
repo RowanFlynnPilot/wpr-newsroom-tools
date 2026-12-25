@@ -1,0 +1,74 @@
+{
+  "berkley": [
+    {
+      "date": "2026-12-28",
+      "time": "7:00 PM",
+      "name": "Tree Board Meeting",
+      "url": "https://berkleymi.portal.civicclerk.com/event/3522/overview",
+      "source": "berkley"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "5:30 PM",
+      "name": "City Council Work Session",
+      "url": "https://berkleymi.portal.civicclerk.com/event/3598/overview",
+      "source": "berkley"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "7:00 PM",
+      "name": "Regular City Council Meeting",
+      "url": "https://berkleymi.portal.civicclerk.com/event/3541/overview",
+      "source": "berkley"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "7:00 PM",
+      "name": "DDA Meeting",
+      "url": "https://berkleymi.portal.civicclerk.com/event/3622/overview",
+      "source": "berkley"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "5:30 PM",
+      "name": "City Council Work Session",
+      "url": "https://berkleymi.portal.civicclerk.com/event/3586/overview",
+      "source": "berkley"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "7:00 PM",
+      "name": "Regular City Council Meeting",
+      "url": "https://berkleymi.portal.civicclerk.com/event/3585/overview",
+      "source": "berkley"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "6:30 PM",
+      "name": "Environmental Advisory Committee",
+      "url": "https://berkleymi.portal.civicclerk.com/event/3634/overview",
+      "source": "berkley"
+    },
+    {
+      "date": "2027-01-25",
+      "time": "7:00 PM",
+      "name": "Tree Board Meeting",
+      "url": "https://berkleymi.portal.civicclerk.com/event/3523/overview",
+      "source": "berkley"
+    },
+    {
+      "date": "2027-02-01",
+      "time": "5:30 PM",
+      "name": "City Council Work Session",
+      "url": "https://berkleymi.portal.civicclerk.com/event/3599/overview",
+      "source": "berkley"
+    },
+    {
+      "date": "2027-02-01",
+      "time": "7:00 PM",
+      "name": "Regular City Council Meeting",
+      "url": "https://berkleymi.portal.civicclerk.com/event/3542/overview",
+      "source": "berkley"
+    }
+  ]
+}
